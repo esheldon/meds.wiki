@@ -69,6 +69,9 @@ An optional JSON string representing the WCS information can be supplied.
 ```
 wcs               SXX JSON string representing the WCS
 ```
+This string would, for example, be a dictionary representation of a FITS
+header holding scamp keywords.
+
 Above `SXX` represents a string of length `XX`.  The `i2` and `i8` are 2 and 8
 integers, and `f4` and `f8` are 4 and 8 byte floats
 
