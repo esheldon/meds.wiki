@@ -17,26 +17,26 @@ More information for each extension is given below
 A binary table with one row for each coadd object.  This table aligns exactly
 row-for-row with the input catalog file.  The minimum required entries are
 ```
-     column             type     description
-     ----------------------------------------------------------------------
-     id                 i8       The id column from the input file
-     number             i8       SExtractor NUMBER column from catalog
-     ncutout            i8       number of cutouts for this object
-     box_size           i8       box size for each cutout
-     file_id            i8[NMAX] zero-offset id into the file names in the 
-                                 image_info extension
-     start_row          i8[NMAX] zero-offset, start of cutout in the 
-                                 image extensions.
-     orig_row           f8[NMAX] zero-offset position in original image
-     orig_col           f8[NMAX] zero-offset position in original image
-     orig_start_row     i8[NMAX] zero-offset start corner in original image
-     orig_start_col     i8[NMAX] zero-offset start corner in original image
-     cutout_row         f8[NMAX] zero-offset position in cutout imag
-     cutout_col         f8[NMAX] zero-offset position in cutout image
-     dudrow             f8[NMAX] jacobian of transformation 
-     dudcol             f8[NMAX] row,col->ra,dec tangent plane (u,v)
-     dvdrow             f8[NMAX] Note Source Extractor uses y for row
-     dvdcol             f8[NMAX]
+column             type     description
+----------------------------------------------------------------------
+id                 i8       The id column from the input file
+number             i8       SExtractor NUMBER column from catalog
+ncutout            i8       number of cutouts for this object
+box_size           i8       box size for each cutout
+file_id            i8[NMAX] zero-offset id into the file names in the 
+                            image_info extension
+start_row          i8[NMAX] zero-offset, start of cutout in the 
+                            image extensions.
+orig_row           f8[NMAX] zero-offset position in original image
+orig_col           f8[NMAX] zero-offset position in original image
+orig_start_row     i8[NMAX] zero-offset start corner in original image
+orig_start_col     i8[NMAX] zero-offset start corner in original image
+cutout_row         f8[NMAX] zero-offset position in cutout imag
+cutout_col         f8[NMAX] zero-offset position in cutout image
+dudrow             f8[NMAX] jacobian of transformation 
+dudcol             f8[NMAX] row,col->ra,dec tangent plane (u,v)
+dvdrow             f8[NMAX] Note Source Extractor uses y for row
+dvdcol             f8[NMAX]
 ```
 where NMAX greater than or equal to the maximum number of cutouts for any
 object in the file.  The types `i8` is an 8-byte integer, and `f8` is
