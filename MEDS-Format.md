@@ -2,7 +2,7 @@ A MEDS file is a FITS file with certain extensions for images data.
 
 The recognized extensions are
 
-* object_data: A binary table with one row for each coadd object.
+* *object_data*: A binary table with one row for each coadd object.
 * image_info: A binary table holding information for each image used to create the MEDS file.
 * metadata: Optional binary table holding any metadata the user wants.
 * image_cutouts: An image extension holding the image cutouts.
