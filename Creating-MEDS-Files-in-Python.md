@@ -1,7 +1,7 @@
 # Using a MEDSMaker
 
 Example
-```
+```python
 import meds
 maker = meds.MEDSMaker(obj_data,
                        image_info,
