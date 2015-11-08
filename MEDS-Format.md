@@ -2,4 +2,73 @@ A MEDS file is a FITS file with certain extensions for images data.
 
 The recognized extensions are
 
-* object_data  Data associated with each object in the catalog
+* object_data: A binary table with one row for each coadd object.
+* image_info: A binary table holding information for each image used to create the MEDS file.
+* metadata: Optional binary table holding any metadata the user wants.
+* image_cutouts: An image extension holding the image cutouts.
+* weight_cutouts: Optional image extension holding the weight image cutouts.
+* seg_cutouts: Optional image extension holding the segmentation cutouts.
+* bmask_cutouts: Optional image extension holding the bitmask plane cutouts.
+
+More information for each extension is given below
+
+== object_data
+
+A binary table with one row for each coadd object.  This table aligns exactly
+row-for-row with the input catalog file.  The minimum required entries are
+```
+     id                 i8       The id column from the input file
+     number             i8       SExtractor NUMBER column from catalog
+     ncutout            i8       number of cutouts for this object
+     box_size           i8       box size for each cutout
+     file_id            i8[NMAX] zero-offset id into the file names in the 
+                                 image_info extension
+     start_row          i8[NMAX] zero-offset, start of cutout in the image extensions.
+     orig_row           f8[NMAX] zero-offset position in original image
+     orig_col           f8[NMAX] zero-offset position in original image
+     orig_start_row     i8[NMAX] zero-offset start corner in original image
+     orig_start_col     i8[NMAX] zero-offset start corner in original image
+     cutout_row         f8[NMAX] zero-offset position in cutout imag
+     cutout_col         f8[NMAX] zero-offset position in cutout image
+     dudrow             f8[NMAX] jacobian of transformation 
+     dudcol             f8[NMAX] row,col->ra,dec tangent plane (u,v)
+     dvdrow             f8[NMAX] Note Source Extractor uses y for row
+     dvdcol             f8[NMAX]
+```
+
+== image_info
+
+A binary table holding information for the images used as well as the
+background and other supplied files. Contains the zeropoints and applied scale
+factors, and potentially wcs information.
+
+== metadata
+A binary table holding all parameters used in making the files, as
+well as the value of all keywords sent to the program, whether used
+or not.  This is good for adding other information such as code
+versions.  Also stored is the reference magnitude zero point for
+rescaling the SE images.
+
+== image_cutouts
+
+An image extension holding the image cutouts.  The images are background subtracted
+if a background image is supplied during creation of the file. The images
+are optionally scaled depending on the input `image_info` structure.
+
+== weight_cutouts
+
+An image extension holding the weight image cutouts.  This is typically
+the inverse variance map.
+
+== bmask_cutouts
+
+Optional image extension holding a bitmask describing each
+pixel.
+
+== seg_cutouts
+
+Optional image extension. For sextractor based catalogs this is the
+segmentation map, but can represent any such binary division of the pixels
+between objects.
+
+
