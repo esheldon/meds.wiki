@@ -14,3 +14,10 @@ Reading MEDS Files
 Creating MEDS Files
 ===================
 [[Creating MEDS Files in Python]]
+
+
+Installation
+=============
+[[Installing the python code]]
+
+[[Installing the C code]]
