@@ -12,7 +12,7 @@ The recognized extensions are
 
 More information for each extension is given below
 
-== object_data
+## object_data
 
 A binary table with one row for each coadd object.  This table aligns exactly
 row-for-row with the input catalog file.  The minimum required entries are
@@ -36,36 +36,36 @@ row-for-row with the input catalog file.  The minimum required entries are
      dvdcol             f8[NMAX]
 ```
 
-== image_info
+## image_info
 
 A binary table holding information for the images used as well as the
 background and other supplied files. Contains the zeropoints and applied scale
 factors, and potentially wcs information.
 
-== metadata
+## metadata
 A binary table holding all parameters used in making the files, as
 well as the value of all keywords sent to the program, whether used
 or not.  This is good for adding other information such as code
 versions.  Also stored is the reference magnitude zero point for
 rescaling the SE images.
 
-== image_cutouts
+## image_cutouts
 
 An image extension holding the image cutouts.  The images are background subtracted
 if a background image is supplied during creation of the file. The images
 are optionally scaled depending on the input `image_info` structure.
 
-== weight_cutouts
+## weight_cutouts
 
 An image extension holding the weight image cutouts.  This is typically
 the inverse variance map.
 
-== bmask_cutouts
+## bmask_cutouts
 
 Optional image extension holding a bitmask describing each
 pixel.
 
-== seg_cutouts
+## seg_cutouts
 
 Optional image extension. For sextractor based catalogs this is the
 segmentation map, but can represent any such binary division of the pixels
