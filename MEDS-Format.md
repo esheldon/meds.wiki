@@ -17,6 +17,8 @@ More information for each extension is given below
 A binary table with one row for each coadd object.  This table aligns exactly
 row-for-row with the input catalog file.  The minimum required entries are
 ```
+     column             type     description
+     ----------------------------------------------------------------------
      id                 i8       The id column from the input file
      number             i8       SExtractor NUMBER column from catalog
      ncutout            i8       number of cutouts for this object
@@ -36,6 +38,9 @@ row-for-row with the input catalog file.  The minimum required entries are
      dvdrow             f8[NMAX] Note Source Extractor uses y for row
      dvdcol             f8[NMAX]
 ```
+where NMAX greater than or equal to the maximum number of cutouts for any
+object in the file.  The types `i8` is an 8-byte integer, and `f8` is
+an 8-byte float.
 
 ## image_info
 
