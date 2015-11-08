@@ -3,7 +3,10 @@
 Example
 ```
 import meds
-maker = meds.MEDSMaker(obj_data, image_info, config=config, meta_data=meta_data)
+maker = meds.MEDSMaker(obj_data,
+                       image_info,
+                       config=config,
+                       meta_data=meta_data)
 maker.write(filename)
 ```
 
