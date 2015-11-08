@@ -46,7 +46,31 @@ an 8-byte float.
 
 A binary table holding information for the images used as well as the
 background and other supplied files. Contains the zeropoints and applied scale
-factors, and potentially wcs information.
+factors, and potentially wcs information.  The required entries are
+```
+column           type description
+----------------------------------------------------------------------
+image_path        SXX path to the image
+image_ext          i2 extension for image in file
+weight_path       SXX path to the weight image, can be empty
+weight_ext         i2 extension for the weight image file
+seg_path          SXX path to the segmentation image, can be empty
+seg_ext            i2 extension for the seg image file
+bmask_path        SXX path to the bitmask image, can be empty
+bmask_ext          i2 extension for the seg image file
+bkg_path          S91 path to the background image, can be empty
+bkg_ext            i2 extension for the background image file
+image_id           i8 and id for the image
+image_flags        i8 flags for the image
+scale              f4 scale to be applied to the image and weight maps
+position_offset    f8 offset from zero-based image coords and the wcs coords
+```
+An optional JSON string representing the WCS information can be supplied.
+```
+wcs               SXX JSON string representing the WCS
+```
+Above `SXX` represents a string of length `XX`.  The `i2` and `i8` are 2 and 8
+integers, and `f4` and `f8` are 4 and 8 byte floats
 
 ## metadata
 A binary table holding all parameters used in making the files, as
