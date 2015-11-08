@@ -23,7 +23,8 @@ row-for-row with the input catalog file.  The minimum required entries are
      box_size           i8       box size for each cutout
      file_id            i8[NMAX] zero-offset id into the file names in the 
                                  image_info extension
-     start_row          i8[NMAX] zero-offset, start of cutout in the image extensions.
+     start_row          i8[NMAX] zero-offset, start of cutout in the 
+                                 image extensions.
      orig_row           f8[NMAX] zero-offset position in original image
      orig_col           f8[NMAX] zero-offset position in original image
      orig_start_row     i8[NMAX] zero-offset start corner in original image
