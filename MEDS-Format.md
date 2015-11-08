@@ -73,11 +73,11 @@ Above `SXX` represents a string of length `XX`.  The `i2` and `i8` are 2 and 8
 integers, and `f4` and `f8` are 4 and 8 byte floats
 
 ## metadata
-A binary table holding all parameters used in making the files, as
-well as the value of all keywords sent to the program, whether used
-or not.  This is good for adding other information such as code
-versions.  Also stored is the reference magnitude zero point for
-rescaling the SE images.
+
+Optional binary table holding any metadata the user wants. Typically this
+is such information as the magnitude zeropoint reference, version of
+various codes used, etc.  The MEDSMaker provided in this repository records
+the versions of numpy, fitsio and esutil used, at a minimum.
 
 ## image_cutouts
 
