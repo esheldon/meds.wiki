@@ -1,10 +1,5 @@
 Welcome to the meds wiki!
 
-
-Format Definition
-==================
-[[MEDS Format]]
-
 Reading MEDS Files
 ===================
 [[Reading MEDS Files in Python]]
@@ -21,3 +16,9 @@ Installation
 [[Installing the python code]]
 
 [[Installing the C code]]
+
+Format Definition
+==================
+[[MEDS Format]]
+
+
