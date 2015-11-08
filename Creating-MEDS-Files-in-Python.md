@@ -26,12 +26,12 @@ The object_data and configuration are described below
 The minimal object_data structure has the following columns for
 each object
 ```
-name    type     description
+name     type     description
 ------------------------------------------------------------
-id       integer Identifier
-box_size integer Cutout box size
-ra       f8      Right ascension in degrees for each object
-dec      f8      Declination in degrees for each object
+id       integer  Identifier
+box_size integer  Cutout box size
+ra       f8       Right ascension in degrees for each object
+dec      f8       Declination in degrees for each object
 ```
 Note the id and box_size can be any integer type.
 
