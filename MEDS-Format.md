@@ -58,7 +58,7 @@ seg_path          SXX path to the segmentation image, can be empty
 seg_ext            i2 extension for the seg image file
 bmask_path        SXX path to the bitmask image, can be empty
 bmask_ext          i2 extension for the seg image file
-bkg_path          S91 path to the background image, can be empty
+bkg_path          SXX path to the background image, can be empty
 bkg_ext            i2 extension for the background image file
 image_id           i8 and id for the image
 image_flags        i8 flags for the image
