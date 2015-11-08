@@ -37,7 +37,9 @@ Note the id and box_size can be any integer type.
 
 ### Configuration
 
-The default configuration can be found here: https://github.com/esheldon/meds/blob/master/meds/defaults.py
+The default configuration can be found here:
+* https://github.com/esheldon/meds/blob/master/meds/defaults.py
+
 All values can be over-ridden via the `conf=` keyword
 
 
