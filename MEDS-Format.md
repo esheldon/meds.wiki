@@ -38,9 +38,11 @@ dudcol             f8[NMAX] row,col->ra,dec tangent plane (u,v)
 dvdrow             f8[NMAX] Note Source Extractor uses y for row
 dvdcol             f8[NMAX]
 ```
+
 where NMAX greater than or equal to the maximum number of cutouts for any
-object in the file.  The types `i8` is an 8-byte integer, and `f8` is
-an 8-byte float.
+object in the file.  The types `i8` is an 8-byte integer, and `f8` is an
+8-byte float.  Any other data the users wants can also be included in this
+extension.
 
 ## image_info
 
@@ -75,6 +77,8 @@ header holding scamp keywords.
 Above `SXX` represents a string of length `XX`.  The `i2` and `i8` are 2 and 8
 integers, and `f4` and `f8` are 4 and 8 byte floats
 
+Any other data the users wants can also be included in this extension.
+
 ## metadata
 
 Optional binary table holding any metadata the user wants. Typically this
@@ -84,24 +88,21 @@ the versions of numpy, fitsio and esutil used, at a minimum.
 
 ## image_cutouts
 
-An image extension holding the image cutouts.  The images are background subtracted
-if a background image is supplied during creation of the file. The images
-are optionally scaled depending on the input `image_info` structure.
+An image extension holding the image cutouts.  The images are background
+subtracted if a background image is supplied during creation of the file. The
+images are optionally scaled depending on the input `image_info` structure.
 
 ## weight_cutouts
 
-An image extension holding the weight image cutouts.  This is typically
-the inverse variance map.
+An image extension holding the weight image cutouts.  This is typically the
+inverse variance map.
 
 ## bmask_cutouts
 
-Optional image extension holding a bitmask describing each
-pixel.
+Optional image extension holding a bitmask describing each pixel.
 
 ## seg_cutouts
 
 Optional image extension. For sextractor based catalogs this is the
 segmentation map, but can represent any such binary division of the pixels
 between objects.
-
-
