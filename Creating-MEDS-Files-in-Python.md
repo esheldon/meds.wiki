@@ -13,8 +13,8 @@ maker.write(filename)
 ## MEDSMaker inputs
 
 The MEDSMaker class takes the following inputs
-* a minimal object_data structure.
-* image_info structure
+* a minimal object_data structure.  Use `meds.util.get_meds_input_struct` to create one.
+* image_info structure.  Use `meds.util.get_image_info_struct` to create one.
 * optional meta_data structure
 * optional configuration
 
