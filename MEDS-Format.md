@@ -44,6 +44,9 @@ object in the file.  The types `i8` is an 8-byte integer, and `f8` is an
 8-byte float.  Any other data the users wants can also be included in this
 extension.
 
+To create this `object_data` structure when writing MEDS files, use
+the `meds.util.get_meds_output_struct` function.
+
 ## image_info
 
 A binary table holding information for the images used as well as the
