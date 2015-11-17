@@ -82,6 +82,9 @@ integers, and `f4` and `f8` are 4 and 8 byte floats
 
 Any other data the users wants can also be included in this extension.
 
+To create an `image_info` structure when writing MEDS files, use the
+`meds.util.get_image_info_struct` function.
+
 ## metadata
 
 Optional binary table holding any metadata the user wants. Typically this
