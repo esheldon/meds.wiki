@@ -20,7 +20,6 @@ row-for-row with the input catalog file.  The minimum required entries are
 column             type     description
 ----------------------------------------------------------------------
 id                 i8       The id column from the input file
-number             i8       SExtractor NUMBER column from catalog
 ncutout            i8       number of cutouts for this object
 box_size           i8       box size for each cutout
 file_id            i8[NMAX] zero-offset id into the file names in the 
@@ -51,7 +50,9 @@ the `meds.util.get_meds_output_struct` function.
 
 A binary table holding information for the images used as well as the
 background and other supplied files. Contains the zeropoints and applied scale
-factors, and potentially wcs information.  The required entries are
+factors, and potentially wcs information.  The usual entries are given below,
+but note the only required entries are
+`image_path, image_ext, image_id, image_flags,magzp,scale`
 ```
 column           type description
 ----------------------------------------------------------------------
