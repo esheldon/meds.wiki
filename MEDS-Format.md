@@ -50,9 +50,10 @@ the `meds.util.get_meds_output_struct` function.
 
 A binary table holding information for the images used as well as the
 background and other supplied files. Contains the zeropoints and applied scale
-factors, and potentially wcs information.  The usual entries are given below,
-but note the only required entries are
-`image_path, image_ext, image_id, image_flags,magzp,scale`
+factors, and potentially wcs information.  The entries returned
+by `meds.util.get_image_info_struct` are given below,
+but note the only required entries are `image_path, image_ext, 
+image_id, image_flags,magzp,scale`
 ```
 column           type description
 ----------------------------------------------------------------------
