@@ -67,7 +67,7 @@ bkg_path          SXX path to the background image, can be empty
 bkg_ext            i2 extension for the background image file
 image_id           i8 and id for the image
 image_flags        i8 flags for the image
-scale              f4 scale to be applied to the image and weight maps
+scale              f4 scale to applied to the image and weight maps
 position_offset    f8 offset from zero-based image coords and the wcs coords
 ```
 An optional JSON string representing the WCS information can be supplied.
