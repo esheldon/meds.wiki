@@ -12,9 +12,9 @@ index=35
 cutout_index=5
 image=m.get_cutout(index, cutout_index)
 
-# read the second cutout for this object
-cutout_index=1
-im = m.get_cutout(index, cutout_index)
+# typically the coadd is stored at cutout_index=0
+cutout_index=0
+coadd_im = m.get_cutout(index, cutout_index)
 
 # get other image types
 seg  = m.get_cutout(index, cutout_index, type=’seg’)
