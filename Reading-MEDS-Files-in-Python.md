@@ -30,7 +30,9 @@ seglist = m.get_cutout_list(index,type=’seg’)
 
 # number of cutouts
 ncutout=m[’ncutout’][index]
-for i in xrange(ncutout):
+
+# process all objects
+for i in xrange(m.size):
     imlist=m.get_cutout_list(i)
     # process the images
 
